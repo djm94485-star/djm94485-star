@@ -32,13 +32,14 @@
 | [Notification Blocker](https://github.com/djm94485-star) | KSU notification blocker module |
 
 ## 🏆 GitHub Trophies
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=djm94485-star&theme=darkhub&no-frame=true&row=1&column=6" />
+  <img src="https://trophy.ryglcloud.net/?username=djm94485-star&theme=darkhub&no-frame=true&no-bg=true&column=6" width="100%" />
 </p>
 
 ## 📈 Contribution Graph
 
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=djm94485-star&theme=github-compact&hide_border=true&bg_color=0D1117" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=djm94485-star&bg_color=0D1117&color=FFFFFF&line=30A14E&point=FFFFFF&area=true&hide_border=true" width="100%" />
 </p>
+
